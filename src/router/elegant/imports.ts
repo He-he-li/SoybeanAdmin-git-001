@@ -21,4 +21,7 @@ export const views: Record<LastLevelRouteKey, RouteComponent | (() => Promise<Ro
   "iframe-page": () => import("@/views/_builtin/iframe-page/[url].vue"),
   login: () => import("@/views/_builtin/login/index.vue"),
   home: () => import("@/views/home/index.vue"),
+  "system-management_permission-management": () => import("@/views/system-management/permission-management/index.vue"),
+  "system-management_role-management": () => import("@/views/system-management/role-management/index.vue"),
+  "system-management_user-management": () => import("@/views/system-management/user-management/index.vue"),
 };

@@ -229,7 +229,12 @@ const local: App.I18n.Schema = {
     404: 'Page Not Found',
     500: 'Server Error',
     'iframe-page': 'Iframe',
-    home: 'Home'
+    home: 'Home',
+    'system-management': 'System Management',
+    'system-management_permission-management': 'Permission Management',
+    'system-management_role-management': 'Role Management',
+    'system-management_user-management': 'User Management'
+
   },
   page: {
     login: {

@@ -23,6 +23,10 @@ declare module "@elegant-router/types" {
     "home": "/home";
     "iframe-page": "/iframe-page/:url";
     "login": "/login/:module(pwd-login|code-login|register|reset-pwd|bind-wechat)?";
+    "system-management": "/system-management";
+    "system-management_permission-management": "/system-management/permission-management";
+    "system-management_role-management": "/system-management/role-management";
+    "system-management_user-management": "/system-management/user-management";
   };
 
   /**
@@ -60,6 +64,7 @@ declare module "@elegant-router/types" {
     | "home"
     | "iframe-page"
     | "login"
+    | "system-management"
   >;
 
   /**
@@ -82,6 +87,9 @@ declare module "@elegant-router/types" {
     | "iframe-page"
     | "login"
     | "home"
+    | "system-management_permission-management"
+    | "system-management_role-management"
+    | "system-management_user-management"
   >;
 
   /**

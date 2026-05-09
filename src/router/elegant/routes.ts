@@ -74,5 +74,43 @@ export const generatedRoutes: GeneratedRoute[] = [
       constant: true,
       hideInMenu: true
     }
+  },
+  {
+    name: 'system-management',
+    path: '/system-management',
+    component: 'layout.base',
+    meta: {
+      title: '系统管理',
+      i18nKey: 'route.system-management'
+    },
+    children: [
+      {
+        name: 'system-management_permission-management',
+        path: '/system-management/permission-management',
+        component: 'view.system-management_permission-management',
+        meta: {
+          title: '权限管理',
+          i18nKey: 'route.system-management_permission-management'
+        }
+      },
+      {
+        name: 'system-management_role-management',
+        path: '/system-management/role-management',
+        component: 'view.system-management_role-management',
+        meta: {
+          title: '角色管理',
+          i18nKey: 'route.system-management_role-management'
+        }
+      },
+      {
+        name: 'system-management_user-management',
+        path: '/system-management/user-management',
+        component: 'view.system-management_user-management',
+        meta: {
+          title: '用户管理',
+          i18nKey: 'route.system-management_user-management'
+        }
+      }
+    ]
   }
 ];

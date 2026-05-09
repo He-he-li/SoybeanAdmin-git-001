@@ -225,7 +225,11 @@ const local: App.I18n.Schema = {
     404: '页面不存在',
     500: '服务器错误',
     'iframe-page': '外链页面',
-    home: '首页'
+    home: '首页',
+    'system-management': '系统管理',
+    'system-management_permission-management': '权限管理',
+    'system-management_role-management': '角色管理',
+    'system-management_user-management': '用户管理'
   },
   page: {
     login: {
