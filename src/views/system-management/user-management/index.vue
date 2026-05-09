@@ -94,7 +94,7 @@
 </template>
 
 <script setup lang="ts">
-import { h, ref } from 'vue';
+import { h, ref, onMounted } from 'vue';
 import { NTag, NButton, NSpace, useMessage } from 'naive-ui';
 import { useNaivePaginatedTable } from '@/hooks/common/table';
 import { fetchGetUserList, fetchDeleteUserById } from '@/service/api/system-user-management/system-management-api';
@@ -138,6 +138,7 @@ const {
     const { data: responseData } = await fetchGetUserList(params);
     return responseData;
   },
+  immediate: true,
   transform: response => {
     if (!response) {
       return {
@@ -240,6 +241,10 @@ const {
       }
     }
   ]
+});
+
+onMounted(() => {
+  getDataByPage(1);
 });
 
 function handleReset() {
